@@ -1,2 +1,2 @@
-# CMCU9DM-Assessment-2-proof-of-process
-CMCU9DM Assessment 2 – proof of process
+Here is my proof of process about the accessment 2 including initial brainstorming notes, screenshots of original reference materials, and an AI detection report.
+Thank you~
